@@ -38,3 +38,9 @@
         add a like to a song showing support
     * READ:
         see total likes given on a song
+5. Search ?? :--------------------------------------------------------------------------
+ * CREATE:
+        search for a song
+    * READ:
+        see search results
+
