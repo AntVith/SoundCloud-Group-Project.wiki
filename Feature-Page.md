@@ -35,6 +35,6 @@
 4. Likes:--------------------------------------------------------------------------
 
     * CREATE:
-        Add a like to a song showing support
+        add a like to a song showing support
     * READ:
-        See total likes given on a song
+        see total likes given on a song
