@@ -1,4 +1,5 @@
-Song:
+ 1. Song:
+
     CREATE:
         post a song
     READ:
@@ -10,7 +11,9 @@ Song:
 
 ********* We will also be adding continuous play of the song throughout the navigation of our site *********
 
-Comments:
+
+ 2. Comments:
+
      CREATE:
         post a comments on a song
     READ:
@@ -20,13 +23,17 @@ Comments:
     DELETE:
         delete their comment
 
-User Page:
+
+3. User Page:
+
     READ:
         view their profile page with their songs and bio on the page
     UPDATE:
         edit their profile page to their liking
 
-Likes:
+
+4. Likes:
+
     CREATE:
         Add a like to a song showing support
     READ:
