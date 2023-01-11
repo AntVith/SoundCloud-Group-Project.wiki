@@ -1,12 +1,12 @@
  1. Song:--------------------------------------------------------------------------
 
-    CREATE:
+    * CREATE:
         post a song
-    READ:
+    * READ:
         view and listen to songs on the platform
-    UPDATE:
+    * UPDATE:
         edit a song post they made
-    DELETE:
+    * DELETE:
         take their song off the site
 
 ********* We will also be adding continuous play of the song throughout the navigation of our site *********
@@ -14,27 +14,27 @@
 
  2. Comments:--------------------------------------------------------------------------
 
-     CREATE:
+     * CREATE:
         post a comments on a song
-    READ:
+    * READ:
         view and listen to comments on the platform and for a specific song
-    UPDATE:
+    * UPDATE:
         edit a comment post they made
-    DELETE:
+    * DELETE:
         delete their comment
 
 
 3. User Page: --------------------------------------------------------------------------
 
-    READ:
+    * READ:
         view their profile page with their songs and bio on the page
-    UPDATE:
+    * UPDATE:
         edit their profile page to their liking
 
 
 4. Likes:--------------------------------------------------------------------------
 
-    CREATE:
+    * CREATE:
         Add a like to a song showing support
-    READ:
+    * READ:
         See total likes given on a song
