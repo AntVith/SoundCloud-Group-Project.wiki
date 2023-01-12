@@ -17,7 +17,7 @@
  
 
 ## COMMENTS 
- ** **User Story: **
+ ** **User Story:**
 - [ ]  As a listener , I want to leave comments on a song so I can share my opinions and thoughts on the song’s quality.   
 
 **Acceptance Criteria**
@@ -47,7 +47,7 @@
 
 
 ## Likes
- ** **User Story: **
+ ** **User Story:**
 - [ ]  As a user, I want to be able to like or unlike a song, and see how many likes a song has, so that I can express appreciation for the song and engage with other listeners.
 
  
