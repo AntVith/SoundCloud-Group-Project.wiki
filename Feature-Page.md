@@ -9,7 +9,7 @@
     * DELETE:
         take their song off the site
 
-**** *MAYBE* We will also be adding continuous play of the song throughout the navigation of our site *********
+******MAYBE??** We will also be adding continuous play of the song throughout the navigation of our site *********
 
 
  2. Comments:--------------------------------------------------------------------------
