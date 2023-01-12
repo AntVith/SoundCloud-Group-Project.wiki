@@ -56,4 +56,4 @@
 - [ ] A like button is displayed on the page for each individual song.
 - [ ] The user can click the like button to like a song, and the button changes appearance to show that the song has been liked (ex. color of the like icon changes) when the button is clicked again to unlike a song the color reverts to indicate that the song is no longer liked.
 - [ ] The number of likes for a song is displayed next to the like button, and is updated when a user likes or unlikes a song.
-- [ ]If the user is not logged in and tries to like a song, the user will be prompted to log in first before the user can like the song.
+- [ ] If the user is not logged in and tries to like a song, the user will be prompted to log in first before the user can like the song.
