@@ -3,7 +3,7 @@
 
 ## SONGS
  **User Story**
-     * As a music creator I want a platform to share my music so other people can listen and possibly become fans.
+     ** As a music creator I want a platform to share my music so other people can listen and possibly become fans.
 
 **Acceptance Criteria**
 - [ ]  A user can click the sign up button OR click the sign in button and log in with their account username and password
@@ -18,7 +18,7 @@
 
 ## COMMENTS 
  **User Story**
-     * As a listener , I want to leave comments on a song so I can share my opinions and thoughts on the song’s quality.   
+     ** As a listener , I want to leave comments on a song so I can share my opinions and thoughts on the song’s quality.   
 
 **Acceptance Criteria**
 - [ ]  A user can click the sign up button on the main page and sign up to make an account, or sign in if they already have an account- this will give the user the option to comment on a song.
@@ -34,7 +34,7 @@
 
 ## User Page 
  **User Story**
-     * As a user, I want to be able to view and manage a page that displays all of the songs I have uploaded and allows me to update or edit my bio or other account information, so that I can easily manage my content and profile.
+     ** As a user, I want to be able to view and manage a page that displays all of the songs I have uploaded and allows me to update or edit my bio or other account information, so that I can easily manage my content and profile.
  
 
 **Acceptance Criteria**
@@ -48,7 +48,7 @@
 
 ## Likes
  **User Story**
-     * As a user, I want to be able to like or unlike a song, and see how many likes a song has, so that I can express appreciation for the song and engage with other listeners.
+     ** As a user, I want to be able to like or unlike a song, and see how many likes a song has, so that I can express appreciation for the song and engage with other listeners.
 
  
 
